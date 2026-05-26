@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm list *)",
+      "Bash(npm --version)",
+      "Bash(npm view *)",
+      "Bash(npm search *)",
+      "Bash(npm pack *)",
+      "Bash(grep -E '\\\\.\\(js|ts|json|mjs\\)$')",
+      "Bash(npm install *)",
+      "Bash(npx vitest *)",
+      "Bash(node *)",
+      "Bash(npx tsc *)",
+      "Bash(python3 -m http.server 8000)",
+      "Bash(echo \"Server PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/index.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/dist/index.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/dist/layout.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/dist/viewer.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/node_modules/@dagrejs/dagre/dist/dagre.esm.js)",
+      "Bash(npx playwright *)",
+      "WebSearch",
+      "WebFetch(domain:www.npmjs.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:jsr.io)",
+      "Bash(grep -E '\\\\.\\(js|mjs|ts\\)$')",
+      "Bash(grep '\\\\.js$')",
+      "Bash(tar -tzf mermaid-js-parser-1.1.1.tgz)",
+      "Bash(grep -E '\\\\.\\(js|mjs|json|ts\\)$')",
+      "Bash(grep -v '\\\\.d\\\\.ts$')",
+      "Bash(timeout 15 npm run dev)",
+      "Bash(npm run *)",
+      "Bash(npm test *)",
+      "Bash(python3 *)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.vite
+*.log
+.DS_Store
+.dockerignore
+Dockerfile
+README.md
+coverage
+.vscode
+.idea
